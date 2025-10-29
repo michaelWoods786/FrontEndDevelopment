@@ -1,0 +1,91 @@
+body{
+  font-family: Arial, sans-serif;
+  background-color: #f3f3f3;
+  text-align: center;
+  padding-top: 50px;
+
+}
+
+button{
+ background-color: #007BFF;
+  color: black;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+input {
+padding: 8px;
+width: 200px;
+}
+
+.weatherCard {
+  /* Add shadows to create the "card" effect */
+  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+  transition: 0.3s;
+
+
+
+}
+
+
+
+.#7dayForecast{
+    
+    display: grid; 
+    grid-template-columns: repeat(7,1fr);
+    gap: 10px 20px;
+    background: white;
+    padding: 5px;
+    border: 2px solid black;
+
+    .day{
+    background: blue;
+    border: 2px solid green;
+    text-align:center;
+    }
+
+
+    .date{
+    background:red;
+    border: 2px solid blue;
+    text-align: right;
+    }
+
+    .temp{
+    background:purple;
+    border: 2px solid pink;
+    text-align: left;
+    }
+
+
+
+
+
+
+}
+
+
+.hidden {
+    display : none;
+}
+
+
+/* On mouse-over, add a deeper shadow */
+.card:hover {
+  box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
+}
+
+/* Add some padding inside the card container */
+.container {
+  padding: 2px 16px;
+}
+
+
+
+
